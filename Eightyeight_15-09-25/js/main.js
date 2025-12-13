@@ -108,3 +108,23 @@ instagramContent.forEach((item) => {
     duplicateNode.setAttribute("aria-hidden", true)
     instagram.appendChild(duplicateNode)
 })
+
+
+
+
+
+const sendEmail = document.getElementById('send_email').addEventListener('click', () => {
+    const email = document.getElementById('input_email').value;
+
+
+    if(!email.includes('@') || !email.includes('.com')){
+        alert('no send')
+    }
+    else{
+        alert('send')
+    }
+})
+
+
+
+
